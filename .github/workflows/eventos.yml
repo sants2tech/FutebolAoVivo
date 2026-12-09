@@ -2,7 +2,8 @@ name: Atualizar eventos
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Duas consultas API-Football por execução; 24 execuções = até 48 consultas/dia.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,16 +25,17 @@ jobs:
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Consultar partidas
         env:
-          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          API_FOOTBALL_KEY: \${{ secrets.API_FOOTBALL_KEY }}
+          FOOTBALL_DATA_TOKEN: \${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: node scripts/atualizar_eventos.mjs
 
       - name: Publicar JSON na branch dados
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
         shell: bash
         run: |
           set -euo pipefail
@@ -46,5 +48,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add eventos.json
           git commit -m "data: atualiza eventos"
-          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git remote add origin "https://x-access-token:\${GH_TOKEN}@github.com/\${GITHUB_REPOSITORY}.git"
           git push --force origin HEAD:dados

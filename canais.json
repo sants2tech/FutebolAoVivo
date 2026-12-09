@@ -1,5 +1,7 @@
 {
-  "_instrucoes": "Associe canais confirmados a cada código de competição. Não invente emissoras ou URLs. A página exibe somente os itens preenchidos.",
+  "_instrucoes": "Cadastre somente transmissões verificadas para o Brasil. Use por_competicao com API:<ID da competição> ou FD:<código Football-Data>. Use por_partida com o ID do provedor para exceções. Cada item: nome, url HTTPS, fonte (URL da grade oficial) e confirmado:true. Sem confirmação, a interface mostrará Transmissão não confirmada.",
+  "por_competicao": {},
+  "por_partida": {},
   "CL": [],
   "BSA": [],
   "PL": [],

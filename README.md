@@ -4,7 +4,7 @@ Central mundial de partidas ao vivo, próximos jogos e resultados, com prioridad
 
 ## Fontes de partidas
 
-- API-Football (opcional, recomendada para ampliar a cobertura): consulta os jogos do dia e os próximos 100 jogos. O plano gratuito informa 100 requisições por dia e cobertura de mais de 1.200 ligas e copas. A cobertura de temporadas e dados ao vivo pode variar por competição.
+- API-Football (opcional, recomendada para ampliar a cobertura): consulta todos os jogos disponíveis para hoje e os próximos dois dias. O plano gratuito informa 100 requisições por dia e cobertura de mais de 1.200 ligas e copas. A cobertura de temporadas e dados ao vivo pode variar por competição.
 - Football-Data.org (fallback): mantém a integração existente para as competições disponíveis no plano gratuito, como Champions League, Brasileirão Série A e principais ligas europeias.
 
 As fontes são normalizadas, deduplicadas e ordenadas com partidas brasileiras primeiro.
@@ -21,7 +21,7 @@ A chave API-Football é necessária para a cobertura mundial ampliada. Sem ela, 
 
 ## Limite de consultas
 
-O workflow executa uma vez por hora. Cada execução faz até duas consultas API-Football (jogos do dia e próximos 100), totalizando até 48 consultas por dia, abaixo do limite publicado de 100 por dia. A consulta Football-Data.org é separada. O cron do GitHub Actions pode atrasar; não é um serviço de tempo real garantido.
+O workflow executa uma vez por hora. Cada execução faz até três consultas API-Football (hoje, amanhã e depois de amanhã), totalizando até 72 consultas por dia, abaixo do limite publicado de 100 por dia. A consulta Football-Data.org é separada. O cron do GitHub Actions pode atrasar; não é um serviço de tempo real garantido.
 
 ## Canais de transmissão
 

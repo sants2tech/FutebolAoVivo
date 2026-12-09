@@ -77,10 +77,10 @@ async function getJson(url, headers, label) {
 }
 async function apiFootball(now, config) {
   if (!AF_KEY) return [];
-  const queries = [
-    new URLSearchParams({ date: dateOnly(now), timezone: TZ }),
-    new URLSearchParams({ next: "100", timezone: TZ })
-  ];
+  const queries = [0, 1, 2].map(offset => new URLSearchParams({
+    date: dateOnly(new Date(now.getTime() + offset * DAY)),
+    timezone: TZ
+  }));
   const matches = new Map();
   for (const query of queries) {
     const payload = await getJson(AF_API + "?" + query, { "x-apisports-key": AF_KEY }, "API-Football");

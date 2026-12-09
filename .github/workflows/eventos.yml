@@ -2,7 +2,7 @@ name: Atualizar eventos
 
 on:
   schedule:
-    # Duas consultas API-Football por execução; 24 execuções = até 48 consultas/dia.
+    # Três consultas API-Football por execução; 24 execuções = até 72 consultas/dia.
     - cron: "17 * * * *"
   workflow_dispatch:
 

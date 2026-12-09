@@ -15,6 +15,11 @@ function dateOnly(date) {
 function textValue(value, fallback = "") {
   return typeof value === "string" ? value.trim() : fallback;
 }
+function safeHttps(value) {
+  if (typeof value !== "string") return "";
+  try { return new URL(value).protocol === "https:" ? value : ""; }
+  catch { return ""; }
+}
 function channelsFor(config, keys, fixtureId) {
   const exact = config.por_partida?.[String(fixtureId)];
   const byCompetition = keys.map(key => config.por_competicao?.[key] ?? config[key]).find(Array.isArray);

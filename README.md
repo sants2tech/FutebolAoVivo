@@ -1,53 +1,70 @@
 # FutebolAoVivo ⚽
 
-Central de partidas ao vivo e próximos jogos, com visual escuro inspirado na experiência do SantsTVPlus. Projeto independente, sem frameworks e sem dependências npm.
+Central mundial de partidas ao vivo, próximos jogos e resultados, com prioridade para competições e clubes brasileiros.
 
-## Como funciona
+## Fontes de partidas
 
-- `eventos.html`: interface responsiva; lê os dados publicados na branch `dados` e atualiza a tela a cada 60 segundos.
-- `scripts/atualizar_eventos.mjs`: consulta a API Football-Data.org, normaliza partidas e grava `out/eventos.json`.
-- `canais.json`: associação manual de competições a canais. O projeto não inventa emissoras nem links.
-- `.github/workflows/eventos.yml`: executa a atualização a cada cinco minutos e publica somente `eventos.json` na branch `dados`.
+- API-Football (opcional, recomendada para ampliar a cobertura): consulta os jogos do dia e os próximos 100 jogos. O plano gratuito informa 100 requisições por dia e cobertura de mais de 1.200 ligas e copas. A cobertura de temporadas e dados ao vivo pode variar por competição.
+- Football-Data.org (fallback): mantém a integração existente para as competições disponíveis no plano gratuito, como Champions League, Brasileirão Série A e principais ligas europeias.
 
-## Configuração obrigatória
+As fontes são normalizadas, deduplicadas e ordenadas com partidas brasileiras primeiro.
 
-1. Crie ou gere um token novo no Football-Data.org. Se um token anterior foi compartilhado em conversa ou local público, revogue-o.
-2. No GitHub, abra **Settings → Secrets and variables → Actions → New repository secret**.
-3. Cadastre o nome `FOOTBALL_DATA_TOKEN` e cole o token no campo de valor. Não coloque o token em arquivos, commits ou mensagens.
-4. Abra **Actions → Atualizar eventos → Run workflow** para executar a primeira coleta manual.
+## Configuração dos segredos
 
-O workflow usa o segredo somente no ambiente do script. O token nunca é gravado no JSON.
+No GitHub, abra Settings → Secrets and variables → Actions.
 
-## Canais
+1. Cadastre API_FOOTBALL_KEY com a chave gratuita obtida em https://dashboard.api-football.com/.
+2. Mantenha FOOTBALL_DATA_TOKEN como fonte complementar/fallback, se já estiver configurado.
+3. Nunca coloque chaves em arquivos, commits ou no HTML.
 
-Edite `canais.json` e informe os nomes das emissoras para cada competição. Exemplo:
+A chave API-Football é necessária para a cobertura mundial ampliada. Sem ela, o sistema continua usando Football-Data.org e sua cobertura mais restrita.
+
+## Limite de consultas
+
+O workflow executa uma vez por hora. Cada execução faz até duas consultas API-Football (jogos do dia e próximos 100), totalizando até 48 consultas por dia, abaixo do limite publicado de 100 por dia. A consulta Football-Data.org é separada. O cron do GitHub Actions pode atrasar; não é um serviço de tempo real garantido.
+
+## Canais de transmissão
+
+Não há, nesta arquitetura gratuita, uma fonte pública confiável e irrestrita que forneça automaticamente a emissora brasileira de cada partida. O projeto não inventa canais.
+
+Cadastre transmissões verificadas em canais.json. Exemplo:
 
 ```json
 {
-  "PL": [{ "nome": "Nome da emissora", "url": "https://exemplo.com" }]
+  "por_competicao": {
+    "API:ID_DA_COMPETICAO": [
+      {
+        "nome": "Nome da emissora/plataforma",
+        "url": "https://site-oficial-da-grade.example",
+        "fonte": "https://link-oficial-que-confirma-a-transmissao.example",
+        "confirmado": true
+      }
+    ]
+  },
+  "por_partida": {}
 }
 ```
 
-Deixe uma lista vazia quando não houver associação confirmada. A página só exibe canais configurados; ela não fornece streams.
+A chave por competição é API:<ID> para API-Football ou FD:<código> para Football-Data.org. A chave por partida permite exceções. Só marque confirmado como true quando a grade oficial confirmar a transmissão para o Brasil. Sem confirmação, a interface exibe Transmissão não confirmada.
 
-## Dados e limitações
+Os direitos mudam por temporada, país e partida. Uma emissora que transmite uma competição não necessariamente transmite todos os jogos.
 
-- A API gratuita do Football-Data.org tem cobertura limitada por competição/plano. Nem todas as ligas, partidas ou estatísticas ao vivo estarão disponíveis.
-- O minuto é estimado a partir do horário de início quando a API não informa o minuto; o intervalo é mostrado como HT quando o status é `PAUSED`.
-- O cron do GitHub Actions pode atrasar e não é um serviço de tempo real garantido.
-- Se a API falhar ou o token estiver ausente, o script encerra com erro e preserva o último JSON válido.
-- O arquivo público de dados fica em `https://raw.githubusercontent.com/sants2tech/FutebolAoVivo/dados/eventos.json`.
+## Arquivos
+
+- eventos.html: interface que lê o JSON público e atualiza a tela a cada 60 segundos.
+- scripts/atualizar_eventos.mjs: coleta, normaliza, deduplica e ordena partidas.
+- canais.json: cadastro de transmissões verificadas.
+- .github/workflows/eventos.yml: atualiza e publica eventos.json na branch dados.
+
+Dados publicados em:
+https://raw.githubusercontent.com/sants2tech/FutebolAoVivo/dados/eventos.json
 
 ## Rodar localmente
 
-Requer Node.js 20 ou superior:
+Node.js 22 ou superior:
 
 ```bash
-FOOTBALL_DATA_TOKEN="seu_token" node scripts/atualizar_eventos.mjs
+API_FOOTBALL_KEY="sua-chave" FOOTBALL_DATA_TOKEN="seu-token" node scripts/atualizar_eventos.mjs
 ```
 
-Abra `eventos.html` por um servidor HTTP local para testar. A página também tenta `./out/eventos.json` como fallback local.
-
-## Competições configuradas
-
-`CL` Champions League, `BSA` Brasileirão Série A, `PL` Premier League, `PD` La Liga, `SA` Serie A (Itália), `BL1` Bundesliga, `FL1` Ligue 1 e `WC` Copa do Mundo. A disponibilidade real depende do plano e da temporada da API.
+Pelo menos uma das duas chaves deve estar configurada.

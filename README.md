@@ -41,11 +41,11 @@ Cadastre transmissões verificadas em canais.json. Exemplo:
       }
     ]
   },
-  "por_partida": {}
+  "por_partida": {\n    "API:ID_DA_PARTIDA": []\n  }
 }
 ```
 
-A chave por competição é API:<ID> para API-Football ou FD:<código> para Football-Data.org. A chave por partida permite exceções. Só marque confirmado como true quando a grade oficial confirmar a transmissão para o Brasil. Sem confirmação, a interface exibe Transmissão não confirmada.
+A chave por competição é API:<ID> para API-Football ou FD:<código> para Football-Data.org. A chave por partida usa API:ID ou FD:ID, conforme o provedor, e permite exceções. A lista times_brasileiros_prioritarios em canais.json controla os clubes destacados, inclusive em torneios internacionais. Só marque confirmado como true quando a grade oficial confirmar a transmissão para o Brasil. Sem confirmação, a interface exibe Transmissão não confirmada.
 
 Os direitos mudam por temporada, país e partida. Uma emissora que transmite uma competição não necessariamente transmite todos os jogos.
 

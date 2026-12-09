@@ -116,7 +116,8 @@ async function main() {
   }
   const unique = new Map();
   for (const match of matches) {
-    const key = match.provider === "API-Football" ? "af:" + match.providerId : [match.home.name, match.away.name, match.utcDate].join("|");
+    const canonical = value => String(value || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const key = [canonical(match.home.name), canonical(match.away.name), new Date(match.utcDate).toISOString().slice(0, 16)].join("|");
     if (!unique.has(key)) unique.set(key, match);
   }
   const events = [...unique.values()].sort(sortBrazilFirst);

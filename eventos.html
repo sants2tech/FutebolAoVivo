@@ -105,7 +105,7 @@
     const top = node("div","card-top");
     const comp = node("div","card-comp");
     comp.append(image(event.competition?.emblem, "", ""));
-    comp.append(node("span","",safe(event.competition?.name,"Competição")));
+    comp.append(node("span","",safe(event.competition?.name,"Competição") + (safe(event.competition?.country) ? " · " + safe(event.competition?.country) : "")));
     top.append(comp);
     top.append(node("span","state " + (event.status === "em_breve" ? "soon" : ""),timeLabel(event)));
     const versus = node("div","versus");
@@ -130,7 +130,7 @@
     const top = node("div","featured-top");
     const competition = node("div","competition");
     competition.append(image(event.competition?.emblem,"",""));
-    competition.append(node("span","",safe(event.competition?.name,"Jogo em destaque")));
+    competition.append(node("span","",safe(event.competition?.name,"Jogo em destaque") + (safe(event.competition?.country) ? " · " + safe(event.competition?.country) : "")));
     top.append(competition,node("span","pill",event.status === "ao_vivo" ? "● AO VIVO" : timeLabel(event)));
     const match = node("div","featured-match");
     const home = node("div","team");

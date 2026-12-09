@@ -1,121 +1,140 @@
 import { readFile, mkdir, writeFile, rename } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
-const TOKEN = process.env.FOOTBALL_DATA_TOKEN;
-const API = "https://api.football-data.org/v4/matches";
+const FD_TOKEN = process.env.FOOTBALL_DATA_TOKEN;
+const AF_KEY = process.env.API_FOOTBALL_KEY;
+const FD_API = "https://api.football-data.org/v4/matches";
+const AF_API = "https://v3.football.api-sports.io/fixtures";
 const OUTPUT = resolve("out/eventos.json");
-const DAY = 24 * 60 * 60 * 1000;
-
-if (!TOKEN) {
-  console.error("Configuração ausente: defina o segredo FOOTBALL_DATA_TOKEN.");
-  process.exit(1);
-}
+const DAY = 86400000;
+const TZ = "America/Sao_Paulo";
 
 function dateOnly(date) {
-  return date.toISOString().slice(0, 10);
+  return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(date);
 }
-
-function safeText(value, fallback = "") {
+function textValue(value, fallback = "") {
   return typeof value === "string" ? value.trim() : fallback;
 }
-
-function estimateMinute(utcDate, status, now = Date.now()) {
-  if (status === "PAUSED") return "HT";
-  const start = Date.parse(utcDate);
-  if (!Number.isFinite(start)) return null;
-  const elapsed = Math.floor((now - start) / 60000);
-  if (elapsed < 0) return null;
-  return Math.min(elapsed, 120);
+function channelsFor(config, keys, fixtureId) {
+  const exact = config.por_partida?.[String(fixtureId)];
+  const byCompetition = keys.map(key => config.por_competicao?.[key] ?? config[key]).find(Array.isArray);
+  const list = Array.isArray(exact) ? exact : (Array.isArray(byCompetition) ? byCompetition : []);
+  return list.filter(item => item && typeof item.nome === "string").map(item => ({
+    nome: item.nome.trim().slice(0, 80),
+    url: typeof item.url === "string" && /^https:\\/\\//i.test(item.url) ? item.url : "",
+    fonte: typeof item.fonte === "string" ? item.fonte.slice(0, 300) : "",
+    confirmado: item.confirmado === true
+  }));
 }
-
-function normalize(match, channels, now) {
-  const status = match.status;
-  let state = "encerrado";
-  if (status === "IN_PLAY" || status === "PAUSED" || status === "EXTRA_TIME" || status === "PENALTY_SHOOTOUT") {
-    state = "ao_vivo";
-  } else if (status === "TIMED" || status === "SCHEDULED") {
-    state = "em_breve";
-  }
-
-  const competitionCode = safeText(match.competition?.code);
-  const configuredChannels = Array.isArray(channels[competitionCode]) ? channels[competitionCode] : [];
-  const minute = state === "ao_vivo" ? estimateMinute(match.utcDate, status, now) : null;
-  const fullTime = match.score?.fullTime ?? {};
-  const homeScore = Number.isInteger(fullTime.home) ? fullTime.home : null;
-  const awayScore = Number.isInteger(fullTime.away) ? fullTime.away : null;
-
+function normalizeApiFootball(item, config) {
+  const f = item.fixture || {}, l = item.league || {}, h = item.teams?.home || {}, a = item.teams?.away || {};
+  const raw = textValue(f.status?.short, "NS");
+  const live = ["1H", "HT", "2H", "ET", "BT", "P", "LIVE"].includes(raw);
+  const upcoming = ["NS", "TBD", "PST"].includes(raw);
+  const id = f.id;
+  const channels = channelsFor(config, ["API:" + l.id, "AF:" + l.id], id);
   return {
-    id: String(match.id),
-    competition: {
-      name: safeText(match.competition?.name, "Competição"),
-      code: competitionCode,
-      emblem: safeText(match.competition?.emblem)
-    },
-    home: {
-      name: safeText(match.homeTeam?.shortName || match.homeTeam?.name, "Mandante"),
-      crest: safeText(match.homeTeam?.crest)
-    },
-    away: {
-      name: safeText(match.awayTeam?.shortName || match.awayTeam?.name, "Visitante"),
-      crest: safeText(match.awayTeam?.crest)
-    },
-    status: state,
-    statusOriginal: safeText(status),
-    minute,
-    utcDate: match.utcDate,
-    score: { home: homeScore, away: awayScore },
-    channels: configuredChannels.filter(item => item && typeof item.nome === "string").map(item => ({
-      nome: item.nome.slice(0, 80),
-      url: typeof item.url === "string" && /^https:\/\//i.test(item.url) ? item.url : ""
-    }))
+    id: "af-" + id, provider: "API-Football", providerId: String(id),
+    competition: { name: textValue(l.name, "Competição"), code: "API:" + String(l.id || ""), country: textValue(l.country), emblem: textValue(l.logo) },
+    home: { name: textValue(h.name, "Mandante"), crest: textValue(h.logo) },
+    away: { name: textValue(a.name, "Visitante"), crest: textValue(a.logo) },
+    status: live ? "ao_vivo" : upcoming ? "em_breve" : "encerrado",
+    statusOriginal: raw, statusDetail: textValue(f.status?.long),
+    minute: live ? (raw === "HT" ? "HT" : (Number.isFinite(f.status?.elapsed) ? f.status.elapsed : null)) : null,
+    utcDate: f.date,
+    score: { home: Number.isInteger(item.goals?.home) ? item.goals.home : null, away: Number.isInteger(item.goals?.away) ? item.goals.away : null },
+    channels, channelStatus: channels.some(channel => channel.confirmado) ? "confirmado" : "nao_confirmado"
   };
 }
-
-async function main() {
-  const now = Date.now();
-  const from = dateOnly(new Date(now - DAY));
-  const to = dateOnly(new Date(now + 2 * DAY));
-  const url = new URL(API);
-  url.searchParams.set("dateFrom", from);
-  url.searchParams.set("dateTo", to);
-
-  const response = await fetch(url, {
-    headers: { "X-Auth-Token": TOKEN },
-    signal: AbortSignal.timeout(30000)
-  });
-
-  if (!response.ok) {
-    console.error(`Football-Data respondeu HTTP ${response.status}. O arquivo anterior será preservado.`);
-    process.exit(1);
-  }
-
-  const payload = await response.json();
-  if (!payload || !Array.isArray(payload.matches)) {
-    console.error("Resposta inesperada da API; o arquivo anterior será preservado.");
-    process.exit(1);
-  }
-
-  const channels = JSON.parse(await readFile(resolve("canais.json"), "utf8"));
-  const eventos = payload.matches
-    .filter(match => match && match.id && match.utcDate && Object.hasOwn(channels, safeText(match.competition?.code)))
-    .map(match => normalize(match, channels, now))
-    .sort((a, b) => Date.parse(a.utcDate) - Date.parse(b.utcDate));
-
-  const document = {
-    atualizado: new Date(now).toISOString(),
-    intervalo: { de: from, ate: to },
-    fonte: "Football-Data.org",
-    eventos
+function normalizeFootballData(item, config) {
+  const raw = item.status, code = textValue(item.competition?.code);
+  const live = ["IN_PLAY", "PAUSED", "EXTRA_TIME", "PENALTY_SHOOTOUT"].includes(raw);
+  const upcoming = ["TIMED", "SCHEDULED"].includes(raw);
+  const channels = channelsFor(config, ["FD:" + code, code], item.id);
+  return {
+    id: "fd-" + item.id, provider: "Football-Data.org", providerId: String(item.id),
+    competition: { name: textValue(item.competition?.name, "Competição"), code: "FD:" + code, country: textValue(item.area?.name), emblem: textValue(item.competition?.emblem) },
+    home: { name: textValue(item.homeTeam?.shortName || item.homeTeam?.name, "Mandante"), crest: textValue(item.homeTeam?.crest) },
+    away: { name: textValue(item.awayTeam?.shortName || item.awayTeam?.name, "Visitante"), crest: textValue(item.awayTeam?.crest) },
+    status: live ? "ao_vivo" : upcoming ? "em_breve" : "encerrado",
+    statusOriginal: textValue(raw), minute: live && raw === "PAUSED" ? "HT" : null, utcDate: item.utcDate,
+    score: { home: Number.isInteger(item.score?.fullTime?.home) ? item.score.fullTime.home : null, away: Number.isInteger(item.score?.fullTime?.away) ? item.score.fullTime.away : null },
+    channels, channelStatus: channels.some(channel => channel.confirmado) ? "confirmado" : "nao_confirmado"
   };
-
+}
+async function getJson(url, headers, label) {
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(30000) });
+  if (!response.ok) throw new Error(label + " HTTP " + response.status);
+  return response.json();
+}
+async function apiFootball(now, config) {
+  if (!AF_KEY) return [];
+  const queries = [
+    new URLSearchParams({ date: dateOnly(now), timezone: TZ }),
+    new URLSearchParams({ next: "100", timezone: TZ })
+  ];
+  const matches = new Map();
+  for (const query of queries) {
+    const payload = await getJson(AF_API + "?" + query, { "x-apisports-key": AF_KEY }, "API-Football");
+    if (payload?.errors && Object.keys(payload.errors).length) throw new Error("API-Football: " + JSON.stringify(payload.errors).slice(0, 250));
+    if (!Array.isArray(payload?.response)) throw new Error("Resposta inválida da API-Football");
+    for (const item of payload.response) if (item?.fixture?.id && item.fixture.date) matches.set(String(item.fixture.id), normalizeApiFootball(item, config));
+  }
+  console.log("API-Football: " + matches.size + " partidas.");
+  return [...matches.values()];
+}
+async function footballData(now, config) {
+  if (!FD_TOKEN) return [];
+  const url = new URL(FD_API);
+  url.searchParams.set("dateFrom", dateOnly(new Date(now.getTime() - DAY)));
+  url.searchParams.set("dateTo", dateOnly(new Date(now.getTime() + 2 * DAY)));
+  const payload = await getJson(url, { "X-Auth-Token": FD_TOKEN }, "Football-Data.org");
+  if (!Array.isArray(payload?.matches)) throw new Error("Resposta inválida da Football-Data.org");
+  const allowed = new Set(["CL", "BSA", "PL", "PD", "SA", "BL1", "FL1", "WC"]);
+  const matches = payload.matches.filter(item => item?.id && allowed.has(textValue(item.competition?.code))).map(item => normalizeFootballData(item, config));
+  console.log("Football-Data.org: " + matches.length + " partidas.");
+  return matches;
+}
+function sortBrazilFirst(a, b) {
+  const isBrazil = event => ["brazil", "brasil"].includes((event.competition?.country || "").toLowerCase());
+  if (isBrazil(a) !== isBrazil(b)) return isBrazil(a) ? -1 : 1;
+  return Date.parse(a.utcDate) - Date.parse(b.utcDate);
+}
+async function main() {
+  const now = new Date();
+  const config = JSON.parse(await readFile(resolve("canais.json"), "utf8"));
+  const results = await Promise.allSettled([apiFootball(now, config), footballData(now, config)]);
+  const matches = [], failures = [];
+  for (const result of results) {
+    if (result.status === "fulfilled") matches.push(...result.value);
+    else failures.push(result.reason?.message || "Falha desconhecida");
+  }
+  const unique = new Map();
+  for (const match of matches) {
+    const key = match.provider === "API-Football" ? "af:" + match.providerId : [match.home.name, match.away.name, match.utcDate].join("|");
+    if (!unique.has(key)) unique.set(key, match);
+  }
+  const events = [...unique.values()].sort(sortBrazilFirst);
+  if (!events.length) {
+    console.error("Nenhuma fonte retornou partidas.", failures.join(" | "));
+    process.exit(1);
+  }
+  const document = {
+    atualizado: now.toISOString(), fusoHorario: TZ,
+    fontes: [...(AF_KEY ? ["API-Football"] : []), ...(FD_TOKEN ? ["Football-Data.org"] : [])],
+    observacoes: [
+      "Cobertura e dados ao vivo dependem da competição e dos limites dos planos gratuitos.",
+      "Canais só são exibidos quando cadastrados com confirmação e fonte verificável."
+    ],
+    falhasFontes: failures, eventos: events
+  };
   await mkdir(dirname(OUTPUT), { recursive: true });
   const temporary = OUTPUT + ".tmp";
-  await writeFile(temporary, JSON.stringify(document, null, 2) + "\n", "utf8");
+  await writeFile(temporary, JSON.stringify(document, null, 2) + "\\n", "utf8");
   await rename(temporary, OUTPUT);
-  console.log(`Atualização concluída: ${eventos.length} partidas entre ${from} e ${to}.`);
+  console.log("Atualização concluída: " + events.length + " partidas.");
 }
-
 main().catch(error => {
-  console.error("Falha na atualização; o último JSON válido foi preservado.", error?.name || "Erro");
+  console.error("Falha na atualização; o último JSON válido foi preservado.", error?.message || "Erro");
   process.exit(1);
 });

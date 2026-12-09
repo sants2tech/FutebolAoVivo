@@ -26,7 +26,7 @@ function channelsFor(config, keys, fixtureId) {
   const list = Array.isArray(exact) ? exact : (Array.isArray(byCompetition) ? byCompetition : []);
   return list.filter(item => item && typeof item.nome === "string").map(item => ({
     nome: item.nome.trim().slice(0, 80),
-    url: typeof item.url === "string" && /^https:\\/\\//i.test(item.url) ? item.url : "",
+    url: safeHttps(item.url),
     fonte: typeof item.fonte === "string" ? item.fonte.slice(0, 300) : "",
     confirmado: item.confirmado === true
   }));
@@ -135,7 +135,7 @@ async function main() {
   };
   await mkdir(dirname(OUTPUT), { recursive: true });
   const temporary = OUTPUT + ".tmp";
-  await writeFile(temporary, JSON.stringify(document, null, 2) + "\\n", "utf8");
+  await writeFile(temporary, JSON.stringify(document, null, 2) + String.fromCharCode(10), "utf8");
   await rename(temporary, OUTPUT);
   console.log("Atualização concluída: " + events.length + " partidas.");
 }

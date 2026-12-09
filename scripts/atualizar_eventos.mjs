@@ -33,7 +33,7 @@ function normalize(match, channels, now) {
   let state = "encerrado";
   if (status === "IN_PLAY" || status === "PAUSED" || status === "EXTRA_TIME" || status === "PENALTY_SHOOTOUT") {
     state = "ao_vivo";
-  } else if (status === "TIMED" || status === "SCHEDULED" || status === "토_BE") {
+  } else if (status === "TIMED" || status === "SCHEDULED") {
     state = "em_breve";
   }
 
@@ -97,7 +97,7 @@ async function main() {
 
   const channels = JSON.parse(await readFile(resolve("canais.json"), "utf8"));
   const eventos = payload.matches
-    .filter(match => match && match.id && match.utcDate)
+    .filter(match => match && match.id && match.utcDate && Object.hasOwn(channels, safeText(match.competition?.code)))
     .map(match => normalize(match, channels, now))
     .sort((a, b) => Date.parse(a.utcDate) - Date.parse(b.utcDate));
 

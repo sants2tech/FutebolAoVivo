@@ -15,6 +15,9 @@ function dateOnly(date) {
 function textValue(value, fallback = "") {
   return typeof value === "string" ? value.trim() : fallback;
 }
+function canonicalName(value) {
+  return String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
 function safeHttps(value) {
   if (typeof value !== "string") return "";
   try { return new URL(value).protocol === "https:" ? value : ""; }
@@ -37,7 +40,7 @@ function normalizeApiFootball(item, config) {
   const live = ["1H", "HT", "2H", "ET", "BT", "P", "LIVE"].includes(raw);
   const upcoming = ["NS", "TBD", "PST"].includes(raw);
   const id = f.id;
-  const channels = channelsFor(config, ["API:" + l.id, "AF:" + l.id], id);
+  const channels = channelsFor(config, ["API:" + l.id, "AF:" + l.id], "API:" + id);
   return {
     id: "af-" + id, provider: "API-Football", providerId: String(id),
     competition: { name: textValue(l.name, "Competição"), code: "API:" + String(l.id || ""), country: textValue(l.country), emblem: textValue(l.logo) },
@@ -55,7 +58,7 @@ function normalizeFootballData(item, config) {
   const raw = item.status, code = textValue(item.competition?.code);
   const live = ["IN_PLAY", "PAUSED", "EXTRA_TIME", "PENALTY_SHOOTOUT"].includes(raw);
   const upcoming = ["TIMED", "SCHEDULED"].includes(raw);
-  const channels = channelsFor(config, ["FD:" + code, code], item.id);
+  const channels = channelsFor(config, ["FD:" + code, code], "FD:" + item.id);
   return {
     id: "fd-" + item.id, provider: "Football-Data.org", providerId: String(item.id),
     competition: { name: textValue(item.competition?.name, "Competição"), code: "FD:" + code, country: textValue(item.area?.name), emblem: textValue(item.competition?.emblem) },
@@ -100,14 +103,17 @@ async function footballData(now, config) {
   console.log("Football-Data.org: " + matches.length + " partidas.");
   return matches;
 }
-function sortBrazilFirst(a, b) {
-  const isBrazil = event => ["brazil", "brasil"].includes((event.competition?.country || "").toLowerCase());
+function sortBrazilFirst(a, b, brazilTeams) {
+  const isBrazil = event => ["brazil", "brasil"].includes((event.competition?.country || "").toLowerCase())
+    || brazilTeams.has(canonicalName(event.home?.name))
+    || brazilTeams.has(canonicalName(event.away?.name));
   if (isBrazil(a) !== isBrazil(b)) return isBrazil(a) ? -1 : 1;
   return Date.parse(a.utcDate) - Date.parse(b.utcDate);
 }
 async function main() {
   const now = new Date();
   const config = JSON.parse(await readFile(resolve("canais.json"), "utf8"));
+  const brazilTeams = new Set((config.times_brasileiros_prioritarios || []).map(canonicalName));
   const results = await Promise.allSettled([apiFootball(now, config), footballData(now, config)]);
   const matches = [], failures = [];
   for (const result of results) {
@@ -116,11 +122,10 @@ async function main() {
   }
   const unique = new Map();
   for (const match of matches) {
-    const canonical = value => String(value || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-    const key = [canonical(match.home.name), canonical(match.away.name), new Date(match.utcDate).toISOString().slice(0, 16)].join("|");
+    const key = [canonicalName(match.home.name), canonicalName(match.away.name), new Date(match.utcDate).toISOString().slice(0, 16)].join("|");
     if (!unique.has(key)) unique.set(key, match);
   }
-  const events = [...unique.values()].sort(sortBrazilFirst);
+  const events = [...unique.values()].sort((a, b) => sortBrazilFirst(a, b, brazilTeams));
   if (!events.length) {
     console.error("Nenhuma fonte retornou partidas.", failures.join(" | "));
     process.exit(1);

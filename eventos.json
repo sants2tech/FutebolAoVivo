@@ -1,0 +1,1290 @@
+{
+  "atualizado": "2026-12-12T10:34:46.787Z",
+  "fusoHorario": "America/Sao_Paulo",
+  "fontes": [
+    "Football-Data.org"
+  ],
+  "observacoes": [
+    "Cobertura e dados ao vivo dependem da competição e dos limites dos planos gratuitos.",
+    "Canais só são exibidos quando cadastrados com confirmação e fonte verificável."
+  ],
+  "falhasFontes": [],
+  "eventos": [
+    {
+      "id": "fd-565888",
+      "provider": "Football-Data.org",
+      "providerId": "565888",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "HSV",
+        "crest": "https://crests.football-data.org/7.png"
+      },
+      "away": {
+        "name": "Schalke",
+        "crest": "https://crests.football-data.org/6.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-11T19:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559602",
+      "provider": "Football-Data.org",
+      "providerId": "559602",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Auxerre",
+        "crest": "https://crests.football-data.org/519.png"
+      },
+      "away": {
+        "name": "Toulouse",
+        "crest": "https://crests.football-data.org/511.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-11T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558491",
+      "provider": "Football-Data.org",
+      "providerId": "558491",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Udinese",
+        "crest": "https://crests.football-data.org/115.png"
+      },
+      "away": {
+        "name": "Frosinone",
+        "crest": "https://crests.football-data.org/470.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-11T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564783",
+      "provider": "Football-Data.org",
+      "providerId": "564783",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Elche",
+        "crest": "https://crests.football-data.org/285.png"
+      },
+      "away": {
+        "name": "Sevilla FC",
+        "crest": "https://crests.football-data.org/559.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-11T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564782",
+      "provider": "Football-Data.org",
+      "providerId": "564782",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Levante",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "name": "Alavés",
+        "crest": "https://crests.football-data.org/263.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T13:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558494",
+      "provider": "Football-Data.org",
+      "providerId": "558494",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Cagliari",
+        "crest": "https://crests.football-data.org/104.png"
+      },
+      "away": {
+        "name": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565890",
+      "provider": "Football-Data.org",
+      "providerId": "565890",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "1. FC Köln",
+        "crest": "https://crests.football-data.org/1.png"
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565886",
+      "provider": "Football-Data.org",
+      "providerId": "565886",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "Stuttgart",
+        "crest": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "name": "Union Berlin",
+        "crest": "https://crests.football-data.org/28.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565884",
+      "provider": "Football-Data.org",
+      "providerId": "565884",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "SC Paderborn",
+        "crest": "https://crests.football-data.org/29.png"
+      },
+      "away": {
+        "name": "Elversberg",
+        "crest": "https://crests.football-data.org/719.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565887",
+      "provider": "Football-Data.org",
+      "providerId": "565887",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "Dortmund",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "name": "Augsburg",
+        "crest": "https://crests.football-data.org/16.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T14:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560690",
+      "provider": "Football-Data.org",
+      "providerId": "560690",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Liverpool",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "name": "Leeds United",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560686",
+      "provider": "Football-Data.org",
+      "providerId": "560686",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Ipswich Town",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "away": {
+        "name": "Newcastle",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560691",
+      "provider": "Football-Data.org",
+      "providerId": "560691",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Fulham",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "away": {
+        "name": "Brentford",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564784",
+      "provider": "Football-Data.org",
+      "providerId": "564784",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Villarreal",
+        "crest": "https://crests.football-data.org/94.png"
+      },
+      "away": {
+        "name": "Rayo Vallecano",
+        "crest": "https://crests.football-data.org/87.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T15:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559596",
+      "provider": "Football-Data.org",
+      "providerId": "559596",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "PSG",
+        "crest": "https://crests.football-data.org/524.png"
+      },
+      "away": {
+        "name": "Paris FC",
+        "crest": "https://crests.football-data.org/1045.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T16:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558492",
+      "provider": "Football-Data.org",
+      "providerId": "558492",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Lecce",
+        "crest": "https://crests.football-data.org/5890.png"
+      },
+      "away": {
+        "name": "Sassuolo",
+        "crest": "https://crests.football-data.org/471.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T17:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565892",
+      "provider": "Football-Data.org",
+      "providerId": "565892",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "M'gladbach",
+        "crest": "https://crests.football-data.org/18.png"
+      },
+      "away": {
+        "name": "Frankfurt",
+        "crest": "https://crests.football-data.org/19.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564779",
+      "provider": "Football-Data.org",
+      "providerId": "564779",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Málaga",
+        "crest": "https://crests.football-data.org/84.png"
+      },
+      "away": {
+        "name": "Barça",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560689",
+      "provider": "Football-Data.org",
+      "providerId": "560689",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Man City",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "away": {
+        "name": "Chelsea",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559598",
+      "provider": "Football-Data.org",
+      "providerId": "559598",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Brest",
+        "crest": "https://crests.football-data.org/512.png"
+      },
+      "away": {
+        "name": "Troyes",
+        "crest": "https://crests.football-data.org/531.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558490",
+      "provider": "Football-Data.org",
+      "providerId": "558490",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png"
+      },
+      "away": {
+        "name": "Bologna",
+        "crest": "https://crests.football-data.org/103.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559599",
+      "provider": "Football-Data.org",
+      "providerId": "559599",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Le Havre",
+        "crest": "https://crests.football-data.org/533.png"
+      },
+      "away": {
+        "name": "Le Mans",
+        "crest": "https://crests.football-data.org/535.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559595",
+      "provider": "Football-Data.org",
+      "providerId": "559595",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Nice",
+        "crest": "https://crests.football-data.org/522.png"
+      },
+      "away": {
+        "name": "RC Lens",
+        "crest": "https://crests.football-data.org/546.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559597",
+      "provider": "Football-Data.org",
+      "providerId": "559597",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Angers SCO",
+        "crest": "https://crests.football-data.org/532.png"
+      },
+      "away": {
+        "name": "Strasbourg",
+        "crest": "https://crests.football-data.org/576.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564785",
+      "provider": "Football-Data.org",
+      "providerId": "564785",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Real Betis",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "name": "Santander",
+        "crest": "https://crests.football-data.org/5335.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-12T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558498",
+      "provider": "Football-Data.org",
+      "providerId": "558498",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Lazio",
+        "crest": "https://crests.football-data.org/110.png"
+      },
+      "away": {
+        "name": "Roma",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T11:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564787",
+      "provider": "Football-Data.org",
+      "providerId": "564787",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Atleti",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "away": {
+        "name": "Valencia",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T13:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560688",
+      "provider": "Football-Data.org",
+      "providerId": "560688",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Arsenal",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "name": "Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560685",
+      "provider": "Football-Data.org",
+      "providerId": "560685",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Brighton Hove",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "away": {
+        "name": "Everton",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558495",
+      "provider": "Football-Data.org",
+      "providerId": "558495",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Inter",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "away": {
+        "name": "Torino",
+        "crest": "https://crests.football-data.org/586.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560682",
+      "provider": "Football-Data.org",
+      "providerId": "560682",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Sunderland",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "away": {
+        "name": "Nottingham",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559601",
+      "provider": "Football-Data.org",
+      "providerId": "559601",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Lorient",
+        "crest": "https://crests.football-data.org/525.png"
+      },
+      "away": {
+        "name": "Lille",
+        "crest": "https://crests.football-data.org/521.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565889",
+      "provider": "Football-Data.org",
+      "providerId": "565889",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "Mainz",
+        "crest": "https://crests.football-data.org/15.png"
+      },
+      "away": {
+        "name": "Freiburg",
+        "crest": "https://crests.football-data.org/17.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T14:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564781",
+      "provider": "Football-Data.org",
+      "providerId": "564781",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Deportivo",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "away": {
+        "name": "Athletic",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T15:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559600",
+      "provider": "Football-Data.org",
+      "providerId": "559600",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Stade Rennais",
+        "crest": "https://crests.football-data.org/529.png"
+      },
+      "away": {
+        "name": "Monaco",
+        "crest": "https://crests.football-data.org/548.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T16:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565891",
+      "provider": "Football-Data.org",
+      "providerId": "565891",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "Hoffenheim",
+        "crest": "https://crests.football-data.org/2.png"
+      },
+      "away": {
+        "name": "Bayern",
+        "crest": "https://crests.football-data.org/5.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T16:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560687",
+      "provider": "Football-Data.org",
+      "providerId": "560687",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Coventry City",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "away": {
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T16:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558493",
+      "provider": "Football-Data.org",
+      "providerId": "558493",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Parma",
+        "crest": "https://crests.football-data.org/112.png"
+      },
+      "away": {
+        "name": "Fiorentina",
+        "crest": "https://crests.football-data.org/99.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T17:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564786",
+      "provider": "Football-Data.org",
+      "providerId": "564786",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Real Sociedad",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
+        "name": "Getafe",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-565885",
+      "provider": "Football-Data.org",
+      "providerId": "565885",
+      "competition": {
+        "name": "Bundesliga",
+        "code": "FD:BL1",
+        "country": "Germany",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "name": "Bremen",
+        "crest": "https://crests.football-data.org/12.png"
+      },
+      "away": {
+        "name": "Leverkusen",
+        "crest": "https://crests.football-data.org/3.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T18:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560683",
+      "provider": "Football-Data.org",
+      "providerId": "560683",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Crystal Palace",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "away": {
+        "name": "Man United",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T19:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559594",
+      "provider": "Football-Data.org",
+      "providerId": "559594",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Olympique Lyon",
+        "crest": "https://crests.football-data.org/523.png"
+      },
+      "away": {
+        "name": "Marseille",
+        "crest": "https://crests.football-data.org/516.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558489",
+      "provider": "Football-Data.org",
+      "providerId": "558489",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Napoli",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "away": {
+        "name": "Milan",
+        "crest": "https://crests.football-data.org/98.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564780",
+      "provider": "Football-Data.org",
+      "providerId": "564780",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "name": "Osasuna",
+        "crest": "https://crests.football-data.org/79.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2026-12-13T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    }
+  ]
+}

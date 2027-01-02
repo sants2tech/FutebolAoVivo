@@ -1,0 +1,1116 @@
+{
+  "atualizado": "2027-01-02T07:47:10.907Z",
+  "fusoHorario": "America/Sao_Paulo",
+  "fontes": [
+    "Football-Data.org"
+  ],
+  "observacoes": [
+    "Cobertura e dados ao vivo dependem da competição e dos limites dos planos gratuitos.",
+    "Canais só são exibidos quando cadastrados com confirmação e fonte verificável."
+  ],
+  "falhasFontes": [],
+  "eventos": [
+    {
+      "id": "fd-560724",
+      "provider": "Football-Data.org",
+      "providerId": "560724",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Leeds United",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "name": "Everton",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "status": "encerrado",
+      "statusOriginal": "FINISHED",
+      "minute": null,
+      "utcDate": "2027-01-01T20:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558473",
+      "provider": "Football-Data.org",
+      "providerId": "558473",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Cagliari",
+        "crest": "https://crests.football-data.org/104.png"
+      },
+      "away": {
+        "name": "Genoa",
+        "crest": "https://crests.football-data.org/107.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T11:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560730",
+      "provider": "Football-Data.org",
+      "providerId": "560730",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Brighton Hove",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "away": {
+        "name": "Man United",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T12:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564807",
+      "provider": "Football-Data.org",
+      "providerId": "564807",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Rayo Vallecano",
+        "crest": "https://crests.football-data.org/87.png"
+      },
+      "away": {
+        "name": "Atleti",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T13:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558474",
+      "provider": "Football-Data.org",
+      "providerId": "558474",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Torino",
+        "crest": "https://crests.football-data.org/586.png"
+      },
+      "away": {
+        "name": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558478",
+      "provider": "Football-Data.org",
+      "providerId": "558478",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Fiorentina",
+        "crest": "https://crests.football-data.org/99.png"
+      },
+      "away": {
+        "name": "Lazio",
+        "crest": "https://crests.football-data.org/110.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560727",
+      "provider": "Football-Data.org",
+      "providerId": "560727",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Liverpool",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "name": "Coventry City",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560723",
+      "provider": "Football-Data.org",
+      "providerId": "560723",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Brentford",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "away": {
+        "name": "Crystal Palace",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560729",
+      "provider": "Football-Data.org",
+      "providerId": "560729",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Nottingham",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "away": {
+        "name": "Fulham",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560725",
+      "provider": "Football-Data.org",
+      "providerId": "560725",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Arsenal",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "name": "Ipswich Town",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560726",
+      "provider": "Football-Data.org",
+      "providerId": "560726",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Sunderland",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "away": {
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564800",
+      "provider": "Football-Data.org",
+      "providerId": "564800",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Levante",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "name": "Valencia",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T15:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559587",
+      "provider": "Football-Data.org",
+      "providerId": "559587",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Brest",
+        "crest": "https://crests.football-data.org/512.png"
+      },
+      "away": {
+        "name": "Marseille",
+        "crest": "https://crests.football-data.org/516.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T16:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558471",
+      "provider": "Football-Data.org",
+      "providerId": "558471",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Roma",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "away": {
+        "name": "Frosinone",
+        "crest": "https://crests.football-data.org/470.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T17:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560722",
+      "provider": "Football-Data.org",
+      "providerId": "560722",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "away": {
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564799",
+      "provider": "Football-Data.org",
+      "providerId": "564799",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Real Sociedad",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
+        "name": "Osasuna",
+        "crest": "https://crests.football-data.org/79.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558475",
+      "provider": "Football-Data.org",
+      "providerId": "558475",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Monza",
+        "crest": "https://crests.football-data.org/5911.png"
+      },
+      "away": {
+        "name": "Milan",
+        "crest": "https://crests.football-data.org/98.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559590",
+      "provider": "Football-Data.org",
+      "providerId": "559590",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Monaco",
+        "crest": "https://crests.football-data.org/548.png"
+      },
+      "away": {
+        "name": "Nice",
+        "crest": "https://crests.football-data.org/522.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564805",
+      "provider": "Football-Data.org",
+      "providerId": "564805",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Espanyol",
+        "crest": "https://crests.football-data.org/80.png"
+      },
+      "away": {
+        "name": "Barça",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559592",
+      "provider": "Football-Data.org",
+      "providerId": "559592",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Lorient",
+        "crest": "https://crests.football-data.org/525.png"
+      },
+      "away": {
+        "name": "Auxerre",
+        "crest": "https://crests.football-data.org/519.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559588",
+      "provider": "Football-Data.org",
+      "providerId": "559588",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Troyes",
+        "crest": "https://crests.football-data.org/531.png"
+      },
+      "away": {
+        "name": "Stade Rennais",
+        "crest": "https://crests.football-data.org/529.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559589",
+      "provider": "Football-Data.org",
+      "providerId": "559589",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Toulouse",
+        "crest": "https://crests.football-data.org/511.png"
+      },
+      "away": {
+        "name": "Angers SCO",
+        "crest": "https://crests.football-data.org/532.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558476",
+      "provider": "Football-Data.org",
+      "providerId": "558476",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Inter",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "away": {
+        "name": "Sassuolo",
+        "crest": "https://crests.football-data.org/471.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T11:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564806",
+      "provider": "Football-Data.org",
+      "providerId": "564806",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Villarreal",
+        "crest": "https://crests.football-data.org/94.png"
+      },
+      "away": {
+        "name": "Sevilla FC",
+        "crest": "https://crests.football-data.org/559.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T13:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558470",
+      "provider": "Football-Data.org",
+      "providerId": "558470",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png"
+      },
+      "away": {
+        "name": "Lecce",
+        "crest": "https://crests.football-data.org/5890.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559586",
+      "provider": "Football-Data.org",
+      "providerId": "559586",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Le Mans",
+        "crest": "https://crests.football-data.org/535.png"
+      },
+      "away": {
+        "name": "Olympique Lyon",
+        "crest": "https://crests.football-data.org/523.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558469",
+      "provider": "Football-Data.org",
+      "providerId": "558469",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Udinese",
+        "crest": "https://crests.football-data.org/115.png"
+      },
+      "away": {
+        "name": "Atalanta",
+        "crest": "https://crests.football-data.org/102.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560728",
+      "provider": "Football-Data.org",
+      "providerId": "560728",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Chelsea",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "away": {
+        "name": "Newcastle",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T14:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564798",
+      "provider": "Football-Data.org",
+      "providerId": "564798",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png"
+      },
+      "away": {
+        "name": "Getafe",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T15:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559591",
+      "provider": "Football-Data.org",
+      "providerId": "559591",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Paris FC",
+        "crest": "https://crests.football-data.org/1045.png"
+      },
+      "away": {
+        "name": "Le Havre",
+        "crest": "https://crests.football-data.org/533.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T16:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559593",
+      "provider": "Football-Data.org",
+      "providerId": "559593",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "Lille",
+        "crest": "https://crests.football-data.org/521.png"
+      },
+      "away": {
+        "name": "Strasbourg",
+        "crest": "https://crests.football-data.org/576.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T16:15:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-560731",
+      "provider": "Football-Data.org",
+      "providerId": "560731",
+      "competition": {
+        "name": "Premier League",
+        "code": "FD:PL",
+        "country": "England",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "home": {
+        "name": "Man City",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "away": {
+        "name": "Tottenham",
+        "crest": "https://crests.football-data.org/73.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T16:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558472",
+      "provider": "Football-Data.org",
+      "providerId": "558472",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Parma",
+        "crest": "https://crests.football-data.org/112.png"
+      },
+      "away": {
+        "name": "Napoli",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T17:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564802",
+      "provider": "Football-Data.org",
+      "providerId": "564802",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Málaga",
+        "crest": "https://crests.football-data.org/84.png"
+      },
+      "away": {
+        "name": "Elche",
+        "crest": "https://crests.football-data.org/285.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564801",
+      "provider": "Football-Data.org",
+      "providerId": "564801",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Santander",
+        "crest": "https://crests.football-data.org/5335.png"
+      },
+      "away": {
+        "name": "Athletic",
+        "crest": "https://crests.football-data.org/77.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T17:30:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-559585",
+      "provider": "Football-Data.org",
+      "providerId": "559585",
+      "competition": {
+        "name": "Ligue 1",
+        "code": "FD:FL1",
+        "country": "France",
+        "emblem": "https://crests.football-data.org/FL1.png"
+      },
+      "home": {
+        "name": "RC Lens",
+        "crest": "https://crests.football-data.org/546.png"
+      },
+      "away": {
+        "name": "PSG",
+        "crest": "https://crests.football-data.org/524.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-558477",
+      "provider": "Football-Data.org",
+      "providerId": "558477",
+      "competition": {
+        "name": "Serie A",
+        "code": "FD:SA",
+        "country": "Italy",
+        "emblem": "https://crests.football-data.org/c111.png"
+      },
+      "home": {
+        "name": "Bologna",
+        "crest": "https://crests.football-data.org/103.png"
+      },
+      "away": {
+        "name": "Juventus",
+        "crest": "https://crests.football-data.org/109.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T19:45:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    },
+    {
+      "id": "fd-564804",
+      "provider": "Football-Data.org",
+      "providerId": "564804",
+      "competition": {
+        "name": "Primera Division",
+        "code": "FD:PD",
+        "country": "Spain",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "name": "Celta",
+        "crest": "https://crests.football-data.org/558.png"
+      },
+      "away": {
+        "name": "Deportivo",
+        "crest": "https://crests.football-data.org/560.png"
+      },
+      "status": "em_breve",
+      "statusOriginal": "TIMED",
+      "minute": null,
+      "utcDate": "2027-01-03T20:00:00Z",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "channels": [],
+      "channelStatus": "nao_confirmado"
+    }
+  ]
+}
